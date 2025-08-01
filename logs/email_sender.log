@@ -1,0 +1,517 @@
+2025-08-01 10:44:46,949 - __main__ - ERROR - Dependências não atendidas
+2025-08-01 10:45:02,621 - __main__ - ERROR - Dependências não atendidas
+2025-08-01 10:45:18,605 - __main__ - ERROR - Dependências não atendidas
+2025-08-01 10:46:16,202 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 10:48:15,774 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 10:48:26,847 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', 'Planilha1']
+2025-08-01 10:48:26,853 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:48:26,853 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:48:26,854 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:50:46,053 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 10:51:07,185 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:51:07,186 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:51:07,187 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:51:07,188 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:51:42,861 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 10:52:08,837 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 10:52:22,319 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 10:52:29,873 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:52:29,874 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:52:29,875 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:52:29,876 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:55:25,307 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 10:55:53,539 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:55:53,540 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:55:53,540 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:55:53,541 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:56:46,166 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 10:59:02,472 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 10:59:08,875 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:08,876 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:08,877 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:59:08,878 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:59:27,263 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:27,264 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:30,074 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:30,075 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:30,076 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:59:30,077 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:59:31,302 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:31,303 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:31,304 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:59:31,305 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:59:32,209 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:32,210 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:32,211 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:59:32,212 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 10:59:34,924 - excel_reader - WARNING - Sheet 03-2025 não encontrado
+2025-08-01 10:59:36,652 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:42,135 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 10:59:42,149 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 10:59:42,150 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 10:59:42,152 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 11:06:36,116 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:06:51,423 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 11:06:58,453 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:06:58,456 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 11:06:58,457 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 11:06:58,459 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 11:08:23,115 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 11:08:26,252 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:08:27,267 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:08:27,268 - excel_reader - WARNING - Sheet 08-2025 não encontrado
+2025-08-01 11:08:30,982 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 11:08:49,585 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:08:49,586 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 11:08:49,586 - excel_reader - ERROR - Sheet para 07/2025 não encontrado
+2025-08-01 11:08:49,588 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 11:14:00,973 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:14:02,044 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:14:02,047 - excel_reader - WARNING - Sheet 07-2025 não encontrado
+2025-08-01 11:15:55,920 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:15:57,119 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:16:14,892 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 11:16:20,419 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:16:20,460 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 11:16:20,465 - excel_reader - INFO - Extraídas 28 empresas válidas das linhas 7-35
+2025-08-01 11:16:20,468 - excel_reader - INFO - Empresas agrupadas em 21 grupos
+2025-08-01 11:16:20,469 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 11:16:53,186 - pdf_finder - WARNING - PDF não encontrado para empresa: AMB DISTRIBUIDORA
+2025-08-01 11:16:53,187 - pdf_finder - WARNING - PDF não encontrado para: AMB DISTRIBUIDORA
+2025-08-01 11:16:53,189 - gui - ERROR - Erro ao enviar para grupo individual_AMB DISTRIBUIDORA: name 'month' is not defined
+2025-08-01 11:16:53,190 - pdf_finder - INFO - Correspondência exata encontrada: A. DOS SANTOS - FESTAS -> A. DOS SANTOS - FESTAS_boleto
+2025-08-01 11:16:53,192 - gui - ERROR - Erro ao enviar para grupo individual_A. DOS SANTOS - FESTAS: name 'month' is not defined
+2025-08-01 11:16:53,196 - pdf_finder - INFO - Correspondência exata encontrada: BRUNA FERNANDA GONZALES -> BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto
+2025-08-01 11:16:53,198 - pdf_finder - WARNING - PDF não encontrado para empresa: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:16:53,200 - pdf_finder - WARNING - PDF não encontrado para: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:16:53,201 - gui - ERROR - Erro ao enviar para grupo 5.0: name 'month' is not defined
+2025-08-01 11:16:53,202 - pdf_finder - INFO - Correspondência exata encontrada: IMPACTO CAMINHOES -> IMPACTO CAMINHOES_boleto
+2025-08-01 11:16:53,205 - pdf_finder - INFO - Correspondência exata encontrada: M.J. BASSO - MADEIRAS -> M.J. BASSO - MADEIRAS_boleto
+2025-08-01 11:16:53,206 - gui - ERROR - Erro ao enviar para grupo 6.0: name 'month' is not defined
+2025-08-01 11:16:53,207 - pdf_finder - INFO - Correspondência exata encontrada: REFA REPRESENTAÇÃO COMERCIAL -> REFA REPRESENTAÇÃO COMERCIAL _boleto
+2025-08-01 11:16:53,208 - gui - ERROR - Erro ao enviar para grupo individual_REFA REPRESENTAÇÃO COMERCIAL: name 'month' is not defined
+2025-08-01 11:16:53,209 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN & CIA LTDA -> FAZAN & CIA LTDA_boleto
+2025-08-01 11:16:53,213 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN ETIQUETAS METALICAS LTDA -> FAZAN ETIQUETAS METALICAS LTDA_boleto
+2025-08-01 11:16:53,215 - pdf_finder - INFO - Correspondência exata encontrada: ML FAZAN IND. E COM DE ETIQ. MET. LTDA -> ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto
+2025-08-01 11:16:53,217 - gui - ERROR - Erro ao enviar para grupo 3.0: name 'month' is not defined
+2025-08-01 11:16:53,218 - pdf_finder - INFO - Correspondência exata encontrada: CAMPOS E HOSHINO LTDA -> CAMPOS E HOSHINO LTDA_boleto
+2025-08-01 11:16:53,220 - gui - ERROR - Erro ao enviar para grupo individual_CAMPOS E HOSHINO LTDA: name 'month' is not defined
+2025-08-01 11:16:53,221 - pdf_finder - INFO - Correspondência exata encontrada: ZAUPA CARDANS LTDA -> ZAUPA CARDANS LTDA_boleto
+2025-08-01 11:16:53,224 - gui - ERROR - Erro ao enviar para grupo individual_ZAUPA CARDANS LTDA: name 'month' is not defined
+2025-08-01 11:16:53,229 - pdf_finder - INFO - Correspondência exata encontrada: FLORESCE MERCANTIL -> FLORESCE MERCANTIL LTDA_boleto
+2025-08-01 11:16:53,230 - gui - ERROR - Erro ao enviar para grupo individual_FLORESCE MERCANTIL: name 'month' is not defined
+2025-08-01 11:16:53,231 - pdf_finder - INFO - Correspondência exata encontrada: FURUTA & CIA LTDA -> FURUTA & CIA LTDA_boleto
+2025-08-01 11:16:53,233 - gui - ERROR - Erro ao enviar para grupo individual_FURUTA & CIA LTDA: name 'month' is not defined
+2025-08-01 11:16:53,234 - pdf_finder - INFO - Correspondência exata encontrada: SOARES & TIMOTEO LTDA -> SOARES & TIMOTEO LTDA_boleto
+2025-08-01 11:16:53,236 - gui - ERROR - Erro ao enviar para grupo individual_SOARES & TIMOTEO LTDA: name 'month' is not defined
+2025-08-01 11:16:53,237 - pdf_finder - INFO - Correspondência exata encontrada: MARIA JULIA FERREIRA -> MARIA JULIA FERREIRA_boleto
+2025-08-01 11:16:53,238 - pdf_finder - INFO - Correspondência exata encontrada: MAX ROYAL IMOBILIARIA -> MAX ROYAL IMOBILIARIA_boleto
+2025-08-01 11:16:53,238 - gui - ERROR - Erro ao enviar para grupo 2.0: name 'month' is not defined
+2025-08-01 11:16:53,239 - pdf_finder - INFO - Correspondência exata encontrada: N. HILLEBRAND FRANZON - ME -> N. HILLEBRAND FRANZON - ME_boleto
+2025-08-01 11:16:53,241 - gui - ERROR - Erro ao enviar para grupo individual_N. HILLEBRAND FRANZON - ME: name 'month' is not defined
+2025-08-01 11:16:53,242 - pdf_finder - INFO - Correspondência exata encontrada: ISOLUX MONTAGEM DE ESTRUTURA LTDA -> ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto
+2025-08-01 11:16:53,242 - gui - ERROR - Erro ao enviar para grupo individual_ISOLUX MONTAGEM DE ESTRUTURA LTDA: name 'month' is not defined
+2025-08-01 11:16:53,245 - pdf_finder - INFO - Correspondência exata encontrada: RICO PALHANO ALIMENTOS LTDA -> RICO PALHANO ALIMENTOS LTDA_boleto
+2025-08-01 11:16:53,247 - pdf_finder - INFO - Correspondência exata encontrada: RPA ALIMENTOS LTDA -> RPA ALIMENTOS LTDA_boleto
+2025-08-01 11:16:53,248 - gui - ERROR - Erro ao enviar para grupo 1.0: name 'month' is not defined
+2025-08-01 11:16:53,249 - pdf_finder - INFO - Correspondência exata encontrada: UTM DESENVOLVIMENTO EDUCACIONAL LTDA -> UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto
+2025-08-01 11:16:53,250 - gui - ERROR - Erro ao enviar para grupo individual_UTM DESENVOLVIMENTO EDUCACIONAL LTDA: name 'month' is not defined
+2025-08-01 11:16:53,252 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS PEÇAS E SERVIÇOS LTDA -> ATHOS PEÇAS E SERVIÇOS LTDA_boleto
+2025-08-01 11:16:53,254 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS SERVIÇOS E LOCAÇÕES -> ATHOS SERVIÇOS E LOCAÇÕES_boleto
+2025-08-01 11:16:53,254 - gui - ERROR - Erro ao enviar para grupo 4.0: name 'month' is not defined
+2025-08-01 11:16:53,256 - pdf_finder - WARNING - PDF não encontrado para empresa: ABRÃO & SILVA LTDA
+2025-08-01 11:16:53,257 - pdf_finder - WARNING - PDF não encontrado para: ABRÃO & SILVA LTDA
+2025-08-01 11:16:53,257 - gui - ERROR - Erro ao enviar para grupo individual_ABRÃO & SILVA LTDA: name 'month' is not defined
+2025-08-01 11:16:53,258 - pdf_finder - INFO - Correspondência exata encontrada: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS -> BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto
+2025-08-01 11:16:53,259 - gui - ERROR - Erro ao enviar para grupo individual_BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS: name 'month' is not defined
+2025-08-01 11:16:53,266 - pdf_finder - WARNING - PDF não encontrado para empresa: SERRALHERIA MKM LTDA
+2025-08-01 11:16:53,268 - pdf_finder - WARNING - PDF não encontrado para: SERRALHERIA MKM LTDA
+2025-08-01 11:16:53,269 - gui - ERROR - Erro ao enviar para grupo individual_SERRALHERIA MKM LTDA: name 'month' is not defined
+2025-08-01 11:16:53,270 - pdf_finder - WARNING - PDF não encontrado para empresa: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:16:53,271 - pdf_finder - WARNING - PDF não encontrado para: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:16:53,272 - gui - ERROR - Erro ao enviar para grupo individual_DR. LUIZ CARLOS BAZZO: name 'month' is not defined
+2025-08-01 11:18:34,437 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:18:35,473 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:18:47,747 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 11:18:49,967 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:18:50,005 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 11:18:50,008 - excel_reader - INFO - Extraídas 28 empresas válidas das linhas 7-35
+2025-08-01 11:18:50,009 - excel_reader - INFO - Empresas agrupadas em 21 grupos
+2025-08-01 11:18:50,012 - pdf_finder - INFO - Encontrados 25 arquivos PDF
+2025-08-01 11:18:53,611 - pdf_finder - WARNING - PDF não encontrado para empresa: AMB DISTRIBUIDORA
+2025-08-01 11:18:53,615 - pdf_finder - WARNING - PDF não encontrado para: AMB DISTRIBUIDORA
+2025-08-01 11:18:57,661 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:18:57,668 - pdf_finder - INFO - Correspondência exata encontrada: A. DOS SANTOS - FESTAS -> A. DOS SANTOS - FESTAS_boleto
+2025-08-01 11:18:57,678 - email_sender - INFO - Anexo adicionado: A. DOS SANTOS - FESTAS_boleto.pdf
+2025-08-01 11:19:02,937 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:02,943 - pdf_finder - INFO - Correspondência exata encontrada: BRUNA FERNANDA GONZALES -> BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto
+2025-08-01 11:19:02,946 - pdf_finder - WARNING - PDF não encontrado para empresa: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:19:02,948 - pdf_finder - WARNING - PDF não encontrado para: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:19:02,960 - email_sender - INFO - Anexo adicionado: BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto.pdf
+2025-08-01 11:19:07,603 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:07,610 - pdf_finder - INFO - Correspondência exata encontrada: IMPACTO CAMINHOES -> IMPACTO CAMINHOES_boleto
+2025-08-01 11:19:07,612 - pdf_finder - INFO - Correspondência exata encontrada: M.J. BASSO - MADEIRAS -> M.J. BASSO - MADEIRAS_boleto
+2025-08-01 11:19:07,619 - email_sender - INFO - Anexo adicionado: IMPACTO CAMINHOES_boleto.pdf
+2025-08-01 11:19:07,625 - email_sender - INFO - Anexo adicionado: M.J. BASSO - MADEIRAS_boleto.pdf
+2025-08-01 11:19:14,952 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:14,961 - pdf_finder - INFO - Correspondência exata encontrada: REFA REPRESENTAÇÃO COMERCIAL -> REFA REPRESENTAÇÃO COMERCIAL _boleto
+2025-08-01 11:19:14,975 - email_sender - INFO - Anexo adicionado: REFA REPRESENTAÇÃO COMERCIAL _boleto.pdf
+2025-08-01 11:19:20,014 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:20,021 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN & CIA LTDA -> FAZAN & CIA LTDA_boleto
+2025-08-01 11:19:20,031 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN ETIQUETAS METALICAS LTDA -> FAZAN ETIQUETAS METALICAS LTDA_boleto
+2025-08-01 11:19:20,034 - pdf_finder - INFO - Correspondência exata encontrada: ML FAZAN IND. E COM DE ETIQ. MET. LTDA -> ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto
+2025-08-01 11:19:20,040 - email_sender - INFO - Anexo adicionado: FAZAN & CIA LTDA_boleto.pdf
+2025-08-01 11:19:20,047 - email_sender - INFO - Anexo adicionado: FAZAN ETIQUETAS METALICAS LTDA_boleto.pdf
+2025-08-01 11:19:20,058 - email_sender - INFO - Anexo adicionado: ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto.pdf
+2025-08-01 11:19:26,404 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:26,410 - pdf_finder - INFO - Correspondência exata encontrada: CAMPOS E HOSHINO LTDA -> CAMPOS E HOSHINO LTDA_boleto
+2025-08-01 11:19:26,419 - email_sender - INFO - Anexo adicionado: CAMPOS E HOSHINO LTDA_boleto.pdf
+2025-08-01 11:19:31,534 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:31,539 - pdf_finder - INFO - Correspondência exata encontrada: ZAUPA CARDANS LTDA -> ZAUPA CARDANS LTDA_boleto
+2025-08-01 11:19:31,547 - email_sender - INFO - Anexo adicionado: ZAUPA CARDANS LTDA_boleto.pdf
+2025-08-01 11:19:36,856 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:36,883 - pdf_finder - INFO - Correspondência exata encontrada: FLORESCE MERCANTIL -> FLORESCE MERCANTIL LTDA_boleto
+2025-08-01 11:19:36,896 - email_sender - INFO - Anexo adicionado: FLORESCE MERCANTIL LTDA_boleto.pdf
+2025-08-01 11:19:41,622 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:41,635 - pdf_finder - INFO - Correspondência exata encontrada: FURUTA & CIA LTDA -> FURUTA & CIA LTDA_boleto
+2025-08-01 11:19:41,645 - email_sender - INFO - Anexo adicionado: FURUTA & CIA LTDA_boleto.pdf
+2025-08-01 11:19:46,509 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:46,558 - pdf_finder - INFO - Correspondência exata encontrada: SOARES & TIMOTEO LTDA -> SOARES & TIMOTEO LTDA_boleto
+2025-08-01 11:19:46,579 - email_sender - INFO - Anexo adicionado: SOARES & TIMOTEO LTDA_boleto.pdf
+2025-08-01 11:19:51,485 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:51,490 - pdf_finder - INFO - Correspondência exata encontrada: MARIA JULIA FERREIRA -> MARIA JULIA FERREIRA_boleto
+2025-08-01 11:19:51,492 - pdf_finder - INFO - Correspondência exata encontrada: MAX ROYAL IMOBILIARIA -> MAX ROYAL IMOBILIARIA_boleto
+2025-08-01 11:19:51,501 - email_sender - INFO - Anexo adicionado: MARIA JULIA FERREIRA_boleto.pdf
+2025-08-01 11:19:51,507 - email_sender - INFO - Anexo adicionado: MAX ROYAL IMOBILIARIA_boleto.pdf
+2025-08-01 11:19:56,991 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:19:57,000 - pdf_finder - INFO - Correspondência exata encontrada: N. HILLEBRAND FRANZON - ME -> N. HILLEBRAND FRANZON - ME_boleto
+2025-08-01 11:19:57,009 - email_sender - INFO - Anexo adicionado: N. HILLEBRAND FRANZON - ME_boleto.pdf
+2025-08-01 11:20:01,963 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:01,970 - pdf_finder - INFO - Correspondência exata encontrada: ISOLUX MONTAGEM DE ESTRUTURA LTDA -> ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto
+2025-08-01 11:20:01,979 - email_sender - INFO - Anexo adicionado: ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto.pdf
+2025-08-01 11:20:06,899 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:06,912 - pdf_finder - INFO - Correspondência exata encontrada: RICO PALHANO ALIMENTOS LTDA -> RICO PALHANO ALIMENTOS LTDA_boleto
+2025-08-01 11:20:06,914 - pdf_finder - INFO - Correspondência exata encontrada: RPA ALIMENTOS LTDA -> RPA ALIMENTOS LTDA_boleto
+2025-08-01 11:20:06,928 - email_sender - INFO - Anexo adicionado: RICO PALHANO ALIMENTOS LTDA_boleto.pdf
+2025-08-01 11:20:06,937 - email_sender - INFO - Anexo adicionado: RPA ALIMENTOS LTDA_boleto.pdf
+2025-08-01 11:20:12,945 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:12,963 - pdf_finder - INFO - Correspondência exata encontrada: UTM DESENVOLVIMENTO EDUCACIONAL LTDA -> UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto
+2025-08-01 11:20:12,979 - email_sender - INFO - Anexo adicionado: UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto.pdf
+2025-08-01 11:20:18,727 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:18,735 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS PEÇAS E SERVIÇOS LTDA -> ATHOS PEÇAS E SERVIÇOS LTDA_boleto
+2025-08-01 11:20:18,736 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS SERVIÇOS E LOCAÇÕES -> ATHOS SERVIÇOS E LOCAÇÕES_boleto
+2025-08-01 11:20:18,742 - email_sender - INFO - Anexo adicionado: ATHOS PEÇAS E SERVIÇOS LTDA_boleto.pdf
+2025-08-01 11:20:18,750 - email_sender - INFO - Anexo adicionado: ATHOS SERVIÇOS E LOCAÇÕES_boleto.pdf
+2025-08-01 11:20:24,270 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:24,283 - pdf_finder - WARNING - PDF não encontrado para empresa: ABRÃO & SILVA LTDA
+2025-08-01 11:20:24,284 - pdf_finder - WARNING - PDF não encontrado para: ABRÃO & SILVA LTDA
+2025-08-01 11:20:27,935 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:27,940 - pdf_finder - INFO - Correspondência exata encontrada: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS -> BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto
+2025-08-01 11:20:27,951 - email_sender - INFO - Anexo adicionado: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto.pdf
+2025-08-01 11:20:32,843 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:32,854 - pdf_finder - WARNING - PDF não encontrado para empresa: SERRALHERIA MKM LTDA
+2025-08-01 11:20:32,854 - pdf_finder - WARNING - PDF não encontrado para: SERRALHERIA MKM LTDA
+2025-08-01 11:20:36,247 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:20:36,257 - pdf_finder - WARNING - PDF não encontrado para empresa: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:20:36,258 - pdf_finder - WARNING - PDF não encontrado para: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:20:39,815 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:27:24,360 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 11:27:25,460 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:27:38,365 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 11:27:38,403 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 11:27:38,407 - excel_reader - INFO - Extraídas 28 empresas válidas das linhas 7-35
+2025-08-01 11:27:38,408 - excel_reader - INFO - Empresas agrupadas em 21 grupos
+2025-08-01 11:27:38,409 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 11:28:00,059 - pdf_finder - WARNING - PDF não encontrado para empresa: AMB DISTRIBUIDORA
+2025-08-01 11:28:00,064 - pdf_finder - WARNING - PDF não encontrado ou inválido para: AMB DISTRIBUIDORA
+2025-08-01 11:28:00,067 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['AMB DISTRIBUIDORA']
+2025-08-01 11:28:00,071 - pdf_finder - INFO - Correspondência exata encontrada: A. DOS SANTOS - FESTAS -> A. DOS SANTOS - FESTAS_boleto
+2025-08-01 11:28:00,080 - email_sender - INFO - Anexo adicionado: A. DOS SANTOS - FESTAS_boleto.pdf
+2025-08-01 11:28:04,885 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:04,897 - pdf_finder - INFO - Correspondência exata encontrada: BRUNA FERNANDA GONZALES -> BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto
+2025-08-01 11:28:04,904 - pdf_finder - WARNING - PDF não encontrado para empresa: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:28:04,905 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 11:28:04,917 - email_sender - INFO - Anexo adicionado: BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto.pdf
+2025-08-01 11:28:09,622 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:09,631 - pdf_finder - INFO - Correspondência exata encontrada: IMPACTO CAMINHOES -> IMPACTO CAMINHOES_boleto
+2025-08-01 11:28:09,634 - pdf_finder - INFO - Correspondência exata encontrada: M.J. BASSO - MADEIRAS -> M.J. BASSO - MADEIRAS_boleto
+2025-08-01 11:28:09,641 - email_sender - INFO - Anexo adicionado: IMPACTO CAMINHOES_boleto.pdf
+2025-08-01 11:28:09,648 - email_sender - INFO - Anexo adicionado: M.J. BASSO - MADEIRAS_boleto.pdf
+2025-08-01 11:28:14,863 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:14,879 - pdf_finder - INFO - Correspondência exata encontrada: REFA REPRESENTAÇÃO COMERCIAL -> REFA REPRESENTAÇÃO COMERCIAL _boleto
+2025-08-01 11:28:14,891 - email_sender - INFO - Anexo adicionado: REFA REPRESENTAÇÃO COMERCIAL _boleto.pdf
+2025-08-01 11:28:20,099 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:20,105 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN & CIA LTDA -> FAZAN & CIA LTDA_boleto
+2025-08-01 11:28:20,108 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN ETIQUETAS METALICAS LTDA -> FAZAN ETIQUETAS METALICAS LTDA_boleto
+2025-08-01 11:28:20,109 - pdf_finder - INFO - Correspondência exata encontrada: ML FAZAN IND. E COM DE ETIQ. MET. LTDA -> ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto
+2025-08-01 11:28:20,117 - email_sender - INFO - Anexo adicionado: FAZAN & CIA LTDA_boleto.pdf
+2025-08-01 11:28:20,121 - email_sender - INFO - Anexo adicionado: FAZAN ETIQUETAS METALICAS LTDA_boleto.pdf
+2025-08-01 11:28:20,126 - email_sender - INFO - Anexo adicionado: ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto.pdf
+2025-08-01 11:28:26,158 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:26,171 - pdf_finder - INFO - Correspondência exata encontrada: CAMPOS E HOSHINO LTDA -> CAMPOS E HOSHINO LTDA_boleto
+2025-08-01 11:28:26,183 - email_sender - INFO - Anexo adicionado: CAMPOS E HOSHINO LTDA_boleto.pdf
+2025-08-01 11:28:30,648 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:30,656 - pdf_finder - INFO - Correspondência exata encontrada: ZAUPA CARDANS LTDA -> ZAUPA CARDANS LTDA_boleto
+2025-08-01 11:28:30,662 - email_sender - INFO - Anexo adicionado: ZAUPA CARDANS LTDA_boleto.pdf
+2025-08-01 11:28:35,031 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:35,037 - pdf_finder - INFO - Correspondência exata encontrada: FLORESCE MERCANTIL -> FLORESCE MERCANTIL LTDA_boleto
+2025-08-01 11:28:35,042 - email_sender - INFO - Anexo adicionado: FLORESCE MERCANTIL LTDA_boleto.pdf
+2025-08-01 11:28:39,515 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:39,525 - pdf_finder - INFO - Correspondência exata encontrada: FURUTA & CIA LTDA -> FURUTA & CIA LTDA_boleto
+2025-08-01 11:28:39,536 - email_sender - INFO - Anexo adicionado: FURUTA & CIA LTDA_boleto.pdf
+2025-08-01 11:28:44,217 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:44,225 - pdf_finder - INFO - Correspondência exata encontrada: SOARES & TIMOTEO LTDA -> SOARES & TIMOTEO LTDA_boleto
+2025-08-01 11:28:44,238 - email_sender - INFO - Anexo adicionado: SOARES & TIMOTEO LTDA_boleto.pdf
+2025-08-01 11:28:49,117 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:49,122 - pdf_finder - INFO - Correspondência exata encontrada: MARIA JULIA FERREIRA -> MARIA JULIA FERREIRA_boleto
+2025-08-01 11:28:49,127 - pdf_finder - INFO - Correspondência exata encontrada: MAX ROYAL IMOBILIARIA -> MAX ROYAL IMOBILIARIA_boleto
+2025-08-01 11:28:49,135 - email_sender - INFO - Anexo adicionado: MARIA JULIA FERREIRA_boleto.pdf
+2025-08-01 11:28:49,139 - email_sender - INFO - Anexo adicionado: MAX ROYAL IMOBILIARIA_boleto.pdf
+2025-08-01 11:28:54,612 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:54,620 - pdf_finder - INFO - Correspondência exata encontrada: N. HILLEBRAND FRANZON - ME -> N. HILLEBRAND FRANZON - ME_boleto
+2025-08-01 11:28:54,625 - email_sender - INFO - Anexo adicionado: N. HILLEBRAND FRANZON - ME_boleto.pdf
+2025-08-01 11:28:59,183 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:28:59,189 - pdf_finder - INFO - Correspondência exata encontrada: ISOLUX MONTAGEM DE ESTRUTURA LTDA -> ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto
+2025-08-01 11:28:59,194 - email_sender - INFO - Anexo adicionado: ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto.pdf
+2025-08-01 11:29:03,988 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:03,995 - pdf_finder - INFO - Correspondência exata encontrada: RICO PALHANO ALIMENTOS LTDA -> RICO PALHANO ALIMENTOS LTDA_boleto
+2025-08-01 11:29:03,999 - pdf_finder - INFO - Correspondência exata encontrada: RPA ALIMENTOS LTDA -> RPA ALIMENTOS LTDA_boleto
+2025-08-01 11:29:04,004 - email_sender - INFO - Anexo adicionado: RICO PALHANO ALIMENTOS LTDA_boleto.pdf
+2025-08-01 11:29:04,008 - email_sender - INFO - Anexo adicionado: RPA ALIMENTOS LTDA_boleto.pdf
+2025-08-01 11:29:09,636 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:09,649 - pdf_finder - INFO - Correspondência exata encontrada: UTM DESENVOLVIMENTO EDUCACIONAL LTDA -> UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto
+2025-08-01 11:29:09,656 - email_sender - INFO - Anexo adicionado: UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto.pdf
+2025-08-01 11:29:14,237 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:14,242 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS PEÇAS E SERVIÇOS LTDA -> ATHOS PEÇAS E SERVIÇOS LTDA_boleto
+2025-08-01 11:29:14,245 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS SERVIÇOS E LOCAÇÕES -> ATHOS SERVIÇOS E LOCAÇÕES_boleto
+2025-08-01 11:29:14,252 - email_sender - INFO - Anexo adicionado: ATHOS PEÇAS E SERVIÇOS LTDA_boleto.pdf
+2025-08-01 11:29:14,257 - email_sender - INFO - Anexo adicionado: ATHOS SERVIÇOS E LOCAÇÕES_boleto.pdf
+2025-08-01 11:29:19,511 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:19,520 - pdf_finder - INFO - Correspondência exata encontrada: ABRÃO & SILVA LTDA -> ABRÃO & SILVA LTDA_boleto
+2025-08-01 11:29:19,525 - email_sender - INFO - Anexo adicionado: ABRÃO & SILVA LTDA_boleto.pdf
+2025-08-01 11:29:24,165 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:24,172 - pdf_finder - INFO - Correspondência exata encontrada: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS -> BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto
+2025-08-01 11:29:24,177 - email_sender - INFO - Anexo adicionado: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto.pdf
+2025-08-01 11:29:28,631 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 11:29:28,652 - pdf_finder - WARNING - PDF não encontrado para empresa: SERRALHERIA MKM LTDA
+2025-08-01 11:29:28,653 - pdf_finder - WARNING - PDF não encontrado ou inválido para: SERRALHERIA MKM LTDA
+2025-08-01 11:29:28,656 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['SERRALHERIA MKM LTDA']
+2025-08-01 11:29:28,665 - pdf_finder - WARNING - PDF não encontrado para empresa: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:29:28,672 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DR. LUIZ CARLOS BAZZO
+2025-08-01 11:29:28,674 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['DR. LUIZ CARLOS BAZZO']
+2025-08-01 13:51:57,507 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 13:51:58,505 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 13:52:52,822 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 13:52:52,862 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 13:52:52,866 - excel_reader - INFO - Extraídas 28 empresas válidas das linhas 7-35
+2025-08-01 13:52:52,867 - excel_reader - INFO - Empresas agrupadas em 21 grupos
+2025-08-01 13:52:52,868 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 13:52:56,013 - pdf_finder - WARNING - PDF não encontrado para empresa: AMB DISTRIBUIDORA
+2025-08-01 13:52:56,015 - pdf_finder - WARNING - PDF não encontrado ou inválido para: AMB DISTRIBUIDORA
+2025-08-01 13:52:56,018 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['AMB DISTRIBUIDORA']
+2025-08-01 13:52:56,022 - pdf_finder - INFO - Correspondência exata encontrada: A. DOS SANTOS - FESTAS -> A. DOS SANTOS - FESTAS_boleto
+2025-08-01 13:52:56,044 - email_sender - INFO - Anexo adicionado: A. DOS SANTOS - FESTAS_boleto.pdf
+2025-08-01 13:53:00,530 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:00,536 - pdf_finder - INFO - Correspondência exata encontrada: BRUNA FERNANDA GONZALES -> BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto
+2025-08-01 13:53:00,537 - pdf_finder - WARNING - PDF não encontrado para empresa: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 13:53:00,538 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 13:53:00,543 - email_sender - INFO - Anexo adicionado: BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto.pdf
+2025-08-01 13:53:05,002 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:05,009 - pdf_finder - INFO - Correspondência exata encontrada: IMPACTO CAMINHOES -> IMPACTO CAMINHOES_boleto
+2025-08-01 13:53:05,010 - pdf_finder - INFO - Correspondência exata encontrada: M.J. BASSO - MADEIRAS -> M.J. BASSO - MADEIRAS_boleto
+2025-08-01 13:53:05,015 - email_sender - INFO - Anexo adicionado: IMPACTO CAMINHOES_boleto.pdf
+2025-08-01 13:53:05,023 - email_sender - INFO - Anexo adicionado: M.J. BASSO - MADEIRAS_boleto.pdf
+2025-08-01 13:53:10,314 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:10,331 - pdf_finder - INFO - Correspondência exata encontrada: REFA REPRESENTAÇÃO COMERCIAL -> REFA REPRESENTAÇÃO COMERCIAL _boleto
+2025-08-01 13:53:10,345 - email_sender - INFO - Anexo adicionado: REFA REPRESENTAÇÃO COMERCIAL _boleto.pdf
+2025-08-01 13:53:14,857 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:14,872 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN & CIA LTDA -> FAZAN & CIA LTDA_boleto
+2025-08-01 13:53:14,899 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN ETIQUETAS METALICAS LTDA -> FAZAN ETIQUETAS METALICAS LTDA_boleto
+2025-08-01 13:53:14,901 - pdf_finder - INFO - Correspondência exata encontrada: ML FAZAN IND. E COM DE ETIQ. MET. LTDA -> ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto
+2025-08-01 13:53:14,909 - email_sender - INFO - Anexo adicionado: FAZAN & CIA LTDA_boleto.pdf
+2025-08-01 13:53:14,920 - email_sender - INFO - Anexo adicionado: FAZAN ETIQUETAS METALICAS LTDA_boleto.pdf
+2025-08-01 13:53:14,934 - email_sender - INFO - Anexo adicionado: ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto.pdf
+2025-08-01 13:53:20,906 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:20,922 - pdf_finder - INFO - Correspondência exata encontrada: CAMPOS E HOSHINO LTDA -> CAMPOS E HOSHINO LTDA_boleto
+2025-08-01 13:53:20,940 - email_sender - INFO - Anexo adicionado: CAMPOS E HOSHINO LTDA_boleto.pdf
+2025-08-01 13:53:25,366 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:25,381 - pdf_finder - INFO - Correspondência exata encontrada: ZAUPA CARDANS LTDA -> ZAUPA CARDANS LTDA_boleto
+2025-08-01 13:53:25,399 - email_sender - INFO - Anexo adicionado: ZAUPA CARDANS LTDA_boleto.pdf
+2025-08-01 13:53:29,745 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:29,760 - pdf_finder - INFO - Correspondência exata encontrada: FLORESCE MERCANTIL -> FLORESCE MERCANTIL LTDA_boleto
+2025-08-01 13:53:29,778 - email_sender - INFO - Anexo adicionado: FLORESCE MERCANTIL LTDA_boleto.pdf
+2025-08-01 13:53:34,696 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:34,701 - pdf_finder - INFO - Correspondência exata encontrada: FURUTA & CIA LTDA -> FURUTA & CIA LTDA_boleto
+2025-08-01 13:53:34,706 - email_sender - INFO - Anexo adicionado: FURUTA & CIA LTDA_boleto.pdf
+2025-08-01 13:53:39,165 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:39,206 - pdf_finder - INFO - Correspondência exata encontrada: SOARES & TIMOTEO LTDA -> SOARES & TIMOTEO LTDA_boleto
+2025-08-01 13:53:39,241 - email_sender - INFO - Anexo adicionado: SOARES & TIMOTEO LTDA_boleto.pdf
+2025-08-01 13:53:43,716 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:43,731 - pdf_finder - INFO - Correspondência exata encontrada: MARIA JULIA FERREIRA -> MARIA JULIA FERREIRA_boleto
+2025-08-01 13:53:43,734 - pdf_finder - INFO - Correspondência exata encontrada: MAX ROYAL IMOBILIARIA -> MAX ROYAL IMOBILIARIA_boleto
+2025-08-01 13:53:43,744 - email_sender - INFO - Anexo adicionado: MARIA JULIA FERREIRA_boleto.pdf
+2025-08-01 13:53:43,755 - email_sender - INFO - Anexo adicionado: MAX ROYAL IMOBILIARIA_boleto.pdf
+2025-08-01 13:53:48,993 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:49,004 - pdf_finder - INFO - Correspondência exata encontrada: N. HILLEBRAND FRANZON - ME -> N. HILLEBRAND FRANZON - ME_boleto
+2025-08-01 13:53:49,013 - email_sender - INFO - Anexo adicionado: N. HILLEBRAND FRANZON - ME_boleto.pdf
+2025-08-01 13:53:53,409 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:53,415 - pdf_finder - INFO - Correspondência exata encontrada: ISOLUX MONTAGEM DE ESTRUTURA LTDA -> ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto
+2025-08-01 13:53:53,422 - email_sender - INFO - Anexo adicionado: ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto.pdf
+2025-08-01 13:53:58,181 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:53:58,190 - pdf_finder - INFO - Correspondência exata encontrada: RICO PALHANO ALIMENTOS LTDA -> RICO PALHANO ALIMENTOS LTDA_boleto
+2025-08-01 13:53:58,192 - pdf_finder - INFO - Correspondência exata encontrada: RPA ALIMENTOS LTDA -> RPA ALIMENTOS LTDA_boleto
+2025-08-01 13:53:58,199 - email_sender - INFO - Anexo adicionado: RICO PALHANO ALIMENTOS LTDA_boleto.pdf
+2025-08-01 13:53:58,209 - email_sender - INFO - Anexo adicionado: RPA ALIMENTOS LTDA_boleto.pdf
+2025-08-01 13:54:03,391 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:54:03,408 - pdf_finder - INFO - Correspondência exata encontrada: UTM DESENVOLVIMENTO EDUCACIONAL LTDA -> UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto
+2025-08-01 13:54:03,426 - email_sender - INFO - Anexo adicionado: UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto.pdf
+2025-08-01 13:54:08,161 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:54:08,166 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS PEÇAS E SERVIÇOS LTDA -> ATHOS PEÇAS E SERVIÇOS LTDA_boleto
+2025-08-01 13:54:08,168 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS SERVIÇOS E LOCAÇÕES -> ATHOS SERVIÇOS E LOCAÇÕES_boleto
+2025-08-01 13:54:08,173 - email_sender - INFO - Anexo adicionado: ATHOS PEÇAS E SERVIÇOS LTDA_boleto.pdf
+2025-08-01 13:54:08,180 - email_sender - INFO - Anexo adicionado: ATHOS SERVIÇOS E LOCAÇÕES_boleto.pdf
+2025-08-01 13:54:13,603 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:54:13,611 - pdf_finder - INFO - Correspondência exata encontrada: ABRÃO & SILVA LTDA -> ABRÃO & SILVA LTDA_boleto
+2025-08-01 13:54:13,617 - email_sender - INFO - Anexo adicionado: ABRÃO & SILVA LTDA_boleto.pdf
+2025-08-01 13:54:17,931 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:54:17,946 - pdf_finder - INFO - Correspondência exata encontrada: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS -> BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto
+2025-08-01 13:54:17,962 - email_sender - INFO - Anexo adicionado: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto.pdf
+2025-08-01 13:54:22,604 - email_sender - INFO - E-mail enviado com sucesso para: luiz.logika@gmail.com
+2025-08-01 13:54:22,610 - pdf_finder - WARNING - PDF não encontrado para empresa: SERRALHERIA MKM LTDA
+2025-08-01 13:54:22,611 - pdf_finder - WARNING - PDF não encontrado ou inválido para: SERRALHERIA MKM LTDA
+2025-08-01 13:54:22,612 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['SERRALHERIA MKM LTDA']
+2025-08-01 13:54:22,615 - pdf_finder - WARNING - PDF não encontrado para empresa: DR. LUIZ CARLOS BAZZO
+2025-08-01 13:54:22,619 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DR. LUIZ CARLOS BAZZO
+2025-08-01 13:54:22,620 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['DR. LUIZ CARLOS BAZZO']
+2025-08-01 13:55:29,213 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 14:01:34,286 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:01:35,649 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:07:10,155 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:07:11,213 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:08:11,068 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 14:08:14,056 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:08:14,095 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:08:14,098 - excel_reader - INFO - Extraídas 26 empresas válidas das linhas 7-35
+2025-08-01 14:08:14,099 - excel_reader - INFO - Empresas agrupadas em 20 grupos
+2025-08-01 14:08:14,100 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:09:53,263 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 14:10:27,618 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:10:28,532 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:10:30,590 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:10:30,635 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:10:30,639 - excel_reader - INFO - Extraídas 29 empresas válidas das linhas 7-35
+2025-08-01 14:10:30,640 - excel_reader - INFO - Empresas agrupadas em 22 grupos
+2025-08-01 14:10:30,644 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:11:32,839 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 14:11:38,389 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:11:39,275 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:11:40,786 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:11:40,824 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:11:40,828 - excel_reader - INFO - Extraídas 28 empresas válidas das linhas 7-35
+2025-08-01 14:11:40,829 - excel_reader - INFO - Empresas agrupadas em 21 grupos
+2025-08-01 14:11:40,830 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:12:13,208 - __main__ - INFO - Aplicação interrompida pelo usuário
+2025-08-01 14:12:16,525 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:12:17,455 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:12:19,517 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:12:19,555 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:12:19,559 - excel_reader - INFO - Extraídas 26 empresas válidas das linhas 7-35
+2025-08-01 14:12:19,561 - excel_reader - INFO - Empresas agrupadas em 20 grupos
+2025-08-01 14:12:19,563 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:12:45,696 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:12:46,753 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:12:48,978 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:12:49,021 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:12:49,025 - excel_reader - INFO - Extraídas 26 empresas válidas das linhas 7-35
+2025-08-01 14:12:49,026 - excel_reader - INFO - Empresas agrupadas em 19 grupos
+2025-08-01 14:12:49,028 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:17:42,592 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:17:43,546 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:17:44,941 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:17:45,001 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:17:45,004 - excel_reader - INFO - Extraídas 27 empresas válidas das linhas 7-35
+2025-08-01 14:17:45,005 - excel_reader - INFO - Empresas agrupadas em 20 grupos
+2025-08-01 14:17:45,007 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:18:11,336 - __main__ - INFO - Iniciando interface gráfica
+2025-08-01 14:18:12,245 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:18:13,560 - excel_reader - INFO - Sheets disponíveis: ['mes 09', '10-24', '11-24', '01-24', '02-24', '03-25', '04-25', '05-25', '06-25', '07-25']
+2025-08-01 14:18:13,599 - excel_reader - INFO - Sheet 07-25 lido com sucesso: 90 linhas
+2025-08-01 14:18:13,602 - excel_reader - INFO - Extraídas 27 empresas válidas das linhas 7-35
+2025-08-01 14:18:13,618 - excel_reader - INFO - Empresas agrupadas em 20 grupos
+2025-08-01 14:18:13,629 - pdf_finder - INFO - Encontrados 26 arquivos PDF
+2025-08-01 14:19:19,732 - email_sender - INFO - Conexão SMTP testada com sucesso
+2025-08-01 14:19:27,195 - pdf_finder - INFO - Correspondência exata encontrada: AJ MONTAGENS INDUSTRIAIS -> AJ MONTAGENS INDUSTRIAIS LTDA_boleto
+2025-08-01 14:19:27,202 - email_sender - INFO - Anexo adicionado: AJ MONTAGENS INDUSTRIAIS LTDA_boleto.pdf
+2025-08-01 14:19:31,068 - email_sender - INFO - E-mail enviado com sucesso para: aj.montagens@hotmail.com
+2025-08-01 14:19:31,074 - pdf_finder - WARNING - PDF não encontrado para empresa: AMB DISTRIBUIDORA DE EQUIP. MEDICO
+2025-08-01 14:19:31,077 - pdf_finder - WARNING - PDF não encontrado ou inválido para: AMB DISTRIBUIDORA DE EQUIP. MEDICO
+2025-08-01 14:19:31,079 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['AMB DISTRIBUIDORA DE EQUIP. MEDICO']
+2025-08-01 14:19:31,084 - pdf_finder - INFO - Correspondência exata encontrada: A. DOS SANTOS - FESTAS -> A. DOS SANTOS - FESTAS_boleto
+2025-08-01 14:19:31,090 - email_sender - INFO - Anexo adicionado: A. DOS SANTOS - FESTAS_boleto.pdf
+2025-08-01 14:19:35,482 - email_sender - INFO - E-mail enviado com sucesso para: andreya-santos@hotmail.com
+2025-08-01 14:19:35,519 - pdf_finder - INFO - Correspondência exata encontrada: BRUNA FERNANDA GONZALES -> BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto
+2025-08-01 14:19:35,526 - pdf_finder - WARNING - PDF não encontrado para empresa: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 14:19:35,549 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DS ARTEFATOS DE MADEIRA LTDA
+2025-08-01 14:19:35,573 - email_sender - INFO - Anexo adicionado: BRUNA FERNANDA GONZALES SOCIEDADE INDIVIDUAL DE ADV_boleto.pdf
+2025-08-01 14:19:39,773 - email_sender - INFO - E-mail enviado com sucesso para: b_gonzales_@hotmail.com
+2025-08-01 14:19:39,784 - pdf_finder - INFO - Correspondência exata encontrada: IMPACTO CAMINHOES -> IMPACTO CAMINHOES_boleto
+2025-08-01 14:19:39,786 - pdf_finder - INFO - Correspondência exata encontrada: M.J. BASSO - MADEIRAS -> M.J. BASSO - MADEIRAS_boleto
+2025-08-01 14:19:39,795 - email_sender - INFO - Anexo adicionado: IMPACTO CAMINHOES_boleto.pdf
+2025-08-01 14:19:39,800 - email_sender - INFO - Anexo adicionado: M.J. BASSO - MADEIRAS_boleto.pdf
+2025-08-01 14:19:44,437 - email_sender - INFO - E-mail enviado com sucesso para: elaine.basso.candido@gmail.com
+2025-08-01 14:19:44,444 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN & CIA LTDA -> FAZAN & CIA LTDA_boleto
+2025-08-01 14:19:44,446 - pdf_finder - INFO - Correspondência exata encontrada: FAZAN ETIQUETAS METALICAS LTDA -> FAZAN ETIQUETAS METALICAS LTDA_boleto
+2025-08-01 14:19:44,449 - pdf_finder - INFO - Correspondência exata encontrada: ML FAZAN IND. E COM DE ETIQ. MET. LTDA -> ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto
+2025-08-01 14:19:44,459 - email_sender - INFO - Anexo adicionado: FAZAN & CIA LTDA_boleto.pdf
+2025-08-01 14:19:44,464 - email_sender - INFO - Anexo adicionado: FAZAN ETIQUETAS METALICAS LTDA_boleto.pdf
+2025-08-01 14:19:44,470 - email_sender - INFO - Anexo adicionado: ML FAZAN IND. E COM DE ETIQ. MET. LTDA_boleto.pdf
+2025-08-01 14:19:49,791 - email_sender - INFO - E-mail enviado com sucesso para: financeiro@fazan.ind.br
+2025-08-01 14:19:49,798 - pdf_finder - INFO - Correspondência exata encontrada: CAMPOS E HOSHINO LTDA -> CAMPOS E HOSHINO LTDA_boleto
+2025-08-01 14:19:49,803 - email_sender - INFO - Anexo adicionado: CAMPOS E HOSHINO LTDA_boleto.pdf
+2025-08-01 14:19:54,201 - email_sender - INFO - E-mail enviado com sucesso para: financeiro@vizzanomoveis.com.br
+2025-08-01 14:19:54,208 - pdf_finder - INFO - Correspondência exata encontrada: ZAUPA CARDANS LTDA -> ZAUPA CARDANS LTDA_boleto
+2025-08-01 14:19:54,213 - email_sender - INFO - Anexo adicionado: ZAUPA CARDANS LTDA_boleto.pdf
+2025-08-01 14:19:57,903 - email_sender - INFO - E-mail enviado com sucesso para: financeirocambe@zaupacardans.com.br
+2025-08-01 14:19:57,910 - pdf_finder - INFO - Correspondência exata encontrada: FLORESCE MERCANTIL -> FLORESCE MERCANTIL LTDA_boleto
+2025-08-01 14:19:57,915 - email_sender - INFO - Anexo adicionado: FLORESCE MERCANTIL LTDA_boleto.pdf
+2025-08-01 14:20:01,875 - email_sender - INFO - E-mail enviado com sucesso para: florescemercantil@gmail.com
+2025-08-01 14:20:01,880 - pdf_finder - INFO - Correspondência exata encontrada: FURUTA & CIA LTDA -> FURUTA & CIA LTDA_boleto
+2025-08-01 14:20:01,885 - email_sender - INFO - Anexo adicionado: FURUTA & CIA LTDA_boleto.pdf
+2025-08-01 14:20:06,248 - email_sender - INFO - E-mail enviado com sucesso para: lidiafuruta@hotmail.com
+2025-08-01 14:20:06,255 - pdf_finder - INFO - Correspondência exata encontrada: SOARES & TIMOTEO LTDA -> SOARES & TIMOTEO LTDA_boleto
+2025-08-01 14:20:06,265 - email_sender - INFO - Anexo adicionado: SOARES & TIMOTEO LTDA_boleto.pdf
+2025-08-01 14:20:10,032 - email_sender - INFO - E-mail enviado com sucesso para: marly_impacto@sercomtel.com.br
+2025-08-01 14:20:10,045 - pdf_finder - INFO - Correspondência exata encontrada: MARIA JULIA FERREIRA -> MARIA JULIA FERREIRA_boleto
+2025-08-01 14:20:10,049 - pdf_finder - INFO - Correspondência exata encontrada: MAX ROYAL IMOBILIARIA -> MAX ROYAL IMOBILIARIA_boleto
+2025-08-01 14:20:10,074 - email_sender - INFO - Anexo adicionado: MARIA JULIA FERREIRA_boleto.pdf
+2025-08-01 14:20:10,084 - email_sender - INFO - Anexo adicionado: MAX ROYAL IMOBILIARIA_boleto.pdf
+2025-08-01 14:20:15,095 - email_sender - INFO - E-mail enviado com sucesso para: maxroyalimobiliaria@hotmail.com
+2025-08-01 14:20:15,109 - pdf_finder - INFO - Correspondência exata encontrada: N. HILLEBRAND FRANZON - ME -> N. HILLEBRAND FRANZON - ME_boleto
+2025-08-01 14:20:15,124 - email_sender - INFO - Anexo adicionado: N. HILLEBRAND FRANZON - ME_boleto.pdf
+2025-08-01 14:20:19,213 - email_sender - INFO - E-mail enviado com sucesso para: nayara.franzon@famed.ufal.br
+2025-08-01 14:20:19,219 - pdf_finder - INFO - Correspondência exata encontrada: ISOLUX MONTAGEM DE ESTRUTURA LTDA -> ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto
+2025-08-01 14:20:19,224 - email_sender - INFO - Anexo adicionado: ISOLUX MONTAGEM DE ESTRUTURA LTDA_boleto.pdf
+2025-08-01 14:20:23,124 - email_sender - INFO - E-mail enviado com sucesso para: obras.isolux@gmail.com
+2025-08-01 14:20:23,131 - pdf_finder - INFO - Correspondência exata encontrada: RICO PALHANO ALIMENTOS LTDA -> RICO PALHANO ALIMENTOS LTDA_boleto
+2025-08-01 14:20:23,132 - pdf_finder - INFO - Correspondência exata encontrada: RPA ALIMENTOS LTDA -> RPA ALIMENTOS LTDA_boleto
+2025-08-01 14:20:23,138 - email_sender - INFO - Anexo adicionado: RICO PALHANO ALIMENTOS LTDA_boleto.pdf
+2025-08-01 14:20:23,145 - email_sender - INFO - Anexo adicionado: RPA ALIMENTOS LTDA_boleto.pdf
+2025-08-01 14:20:27,797 - email_sender - INFO - E-mail enviado com sucesso para: ricopalhano@sercomtel.com.br
+2025-08-01 14:20:27,805 - pdf_finder - INFO - Correspondência exata encontrada: UTM DESENVOLVIMENTO EDUCACIONAL LTDA -> UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto
+2025-08-01 14:20:27,811 - email_sender - INFO - Anexo adicionado: UTM DESENVOLVIMENTO EDUCACIONAL LTDA_boleto.pdf
+2025-08-01 14:20:31,666 - email_sender - INFO - E-mail enviado com sucesso para: rosepaduaribeiro@gmail.com
+2025-08-01 14:20:31,673 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS PEÇAS E SERVIÇOS LTDA -> ATHOS PEÇAS E SERVIÇOS LTDA_boleto
+2025-08-01 14:20:31,677 - pdf_finder - INFO - Correspondência exata encontrada: ATHOS SERVIÇOS E LOCAÇÕES -> ATHOS SERVIÇOS E LOCAÇÕES_boleto
+2025-08-01 14:20:31,685 - email_sender - INFO - Anexo adicionado: ATHOS PEÇAS E SERVIÇOS LTDA_boleto.pdf
+2025-08-01 14:20:31,693 - email_sender - INFO - Anexo adicionado: ATHOS SERVIÇOS E LOCAÇÕES_boleto.pdf
+2025-08-01 14:20:36,161 - email_sender - INFO - E-mail enviado com sucesso para: vendas.athos@outlook.com.br
+2025-08-01 14:20:36,179 - pdf_finder - INFO - Correspondência exata encontrada: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS -> BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto
+2025-08-01 14:20:36,197 - email_sender - INFO - Anexo adicionado: BARBOSA E CARVALHO ADVOGADOS ASSOCIADOS _boleto.pdf
+2025-08-01 14:20:40,055 - email_sender - INFO - E-mail enviado com sucesso para: ulissesalexandre@barbosacarvalhoadvogados.adv.br
+2025-08-01 14:20:40,061 - pdf_finder - WARNING - PDF não encontrado para empresa: SERRALHERIA MKM LTDA
+2025-08-01 14:20:40,062 - pdf_finder - WARNING - PDF não encontrado ou inválido para: SERRALHERIA MKM LTDA
+2025-08-01 14:20:40,063 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['SERRALHERIA MKM LTDA']
+2025-08-01 14:20:40,066 - pdf_finder - WARNING - PDF não encontrado para empresa: DR. LUIZ CARLOS BAZZO
+2025-08-01 14:20:40,068 - pdf_finder - WARNING - PDF não encontrado ou inválido para: DR. LUIZ CARLOS BAZZO
+2025-08-01 14:20:40,074 - email_sender - WARNING - Nenhum PDF válido encontrado para envio. Empresas: ['DR. LUIZ CARLOS BAZZO']
+2025-08-01 14:21:04,650 - __main__ - INFO - Aplicação interrompida pelo usuário
